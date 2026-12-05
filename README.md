@@ -6,7 +6,7 @@ Um **ESP32** simulado no [Wokwi](https://wokwi.com) lê um **potenciômetro** (q
 > **Aviso:** projeto didático. O potenciômetro **não** mede sinal cardíaco e o sistema **não** serve para diagnóstico ou monitoramento clínico.
 
 Trabalho final da disciplina Objetos Inteligentes Conectados, Universidade Presbiteriana Mackenzie.
-Autores: Walisson Rubens Lopes de Oliveira e André Luis de Oliveira.
+Autor: Walisson Rubens Lopes de Oliveira.
 
 - Vídeo-demonstração: https://www.youtube.com/watch?v=6ZucGE_HCE4
 - Projeto no Wokwi: https://wokwi.com/projects/482601270306746369
