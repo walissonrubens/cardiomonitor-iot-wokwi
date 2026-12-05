@@ -8,8 +8,8 @@ Um **ESP32** simulado no [Wokwi](https://wokwi.com) lê um **potenciômetro** (q
 Trabalho final da disciplina Objetos Inteligentes Conectados, Universidade Presbiteriana Mackenzie.
 Autores: Walisson Rubens Lopes de Oliveira e André Luis de Oliveira.
 
-- Vídeo-demonstração: **[COLE AQUI O LINK DO YOUTUBE]**
-- Projeto no Wokwi: **[COLE AQUI O LINK DO PROJETO NO WOKWI (botão SHARE)]**
+- Vídeo-demonstração: https://www.youtube.com/watch?v=6ZucGE_HCE4
+- Projeto no Wokwi: https://wokwi.com/projects/482601270306746369
 
 ![Circuito no Wokwi](docs/circuito_wokwi.png)
 
