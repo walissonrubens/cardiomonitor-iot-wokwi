@@ -1,11 +1,3 @@
-// CardioMonitor IoT - versão com medição de tempos de resposta (Wokwi / ESP32)
-// Igual ao sketch original, com 3 acréscimos marcados com [MEDIÇÃO]:
-//  1) Sensor -> MQTT: o ESP32 assina o próprio tópico de dados e mede o tempo
-//     entre publicar e receber de volta do broker (RTT). Tempo de ida ≈ RTT/2.
-//  2) Comando -> atuador: no Monitor Serial, digite  l  (LED) ou  b  (buzzer).
-//     O ESP32 publica o comando no tópico de comando e mede o tempo até o
-//     callback acionar o pino (RTT). Tempo da ação do atuador ≈ RTT/2.
-//  3) Correção: removido o "return" do setup() (impedia configurar o MQTT se o Wi-Fi falhasse).
 #include <WiFi.h>
 #include <PubSubClient.h>
 
